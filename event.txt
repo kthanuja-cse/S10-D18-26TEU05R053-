@@ -1,0 +1,8 @@
+
+
+General Pass|100
+VIP Pass|250
+Premium Pass|400
+Python Workshop|150
+Web Development Workshop|200
+AI Workshop|300
